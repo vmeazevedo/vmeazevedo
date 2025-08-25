@@ -2,9 +2,11 @@
 
 I'm Vinícius Azevedo.<br><br>
 
-Data Analyst with solid experience in software engineering and digital product management. Specialist in exploratory data analysis, process automation and data visualization, using tools such as AWS Athena, SQL, Python, PySpark, AWS QuickSight and Power BI, with a focus on supporting strategic decisions based on data.
+🎯 Data Analyst with a solid background in software engineering and digital products, working at the intersection of technology, data, and strategy. I have hands-on experience in exploratory data analysis, process automation, and indicator visualization, supporting critical business decisions in highly complex environments.
 
-Graduated in Control and Automation Engineering, with postgraduate degrees in Economics and Software Engineering, he combines a strong technical base with analytical and strategic vision. He worked on high-impact projects, such as the evolution of negative banking and risk systems, generating relevant optimizations and efficiency gains. He also participated in innovative initiatives in the aerospace and automotive sectors.
+🛠️ I use tools such as SQL, Python, Spark, Databricks, Airflow, Snowflake, AWS, Azure, Power BI, and QuickSight to transform data into concrete actions, focusing on efficiency gains, resource savings, and scalability. I have delivered high-impact projects, such as the modernization of negative credit and bank risk systems, generating multimillion-dollar savings and significant operational improvements.
+
+📚 I am a Control and Automation Engineer with postgraduate degrees in Economics and Software Engineering, which allows me to combine a robust technical foundation with analytical and strategic vision. I have also worked on projects in the aerospace and automotive sectors, bringing multidisciplinary expertise to solve complex problems with creativity and consistency.
 
 - 📍  I'm currently living in **São Paulo, Brazil**.
 - ⚙️ I use daily: `Python`, `AWS`.

@@ -9,7 +9,7 @@ I'm Vinícius Azevedo.<br><br>
 📚 I am a Control and Automation Engineer with postgraduate degrees in Economics and Software Engineering, which allows me to combine a robust technical foundation with analytical and strategic vision. I have also worked on projects in the aerospace and automotive sectors, bringing multidisciplinary expertise to solve complex problems with creativity and consistency.
 
 - 📍  I'm currently living in **São Paulo, Brazil**.
-- ⚙️ I use daily: `Python`, `AWS`.
+- ⚙️ I use daily: `Snowflake`, `SQL` and `Python`.
 - 🌱 I'm currently studying **Data Analytics**.
 - 📝 English: EFSET English Certificate 68/100 (C1 Advanced)
 (https://www.efset.org/cert/zLkYKU)

@@ -1,22 +1,22 @@
-# 💫 About Me:
+# About Me:
 
 I'm Vinícius Azevedo.<br><br>
 
-🎯 Data Analyst with a solid background in software engineering and digital products, working at the intersection of technology, data, and strategy. I have hands-on experience in exploratory data analysis, process automation, and indicator visualization, supporting critical business decisions in highly complex environments.
+Engineer specialized in building mission-critical systems, with a career spanning embedded automotive platforms, banking infrastructure, and modern data platforms.
+ 
+Currently a Senior Data Platform Engineer, I design and scale the data systems behind strategic decisions and critical operations — pipelines, platforms, and automation built for reliability at production scale. My work sits at the intersection of data engineering, analytics, and business strategy, with a strong bias toward systems that are correct, observable, and accountable.
+ 
+My background in regulated and high-stakes industries — automotive, financial services, renewable energy — shaped how I think about software: data correctness and system reliability aren't features, they're prerequisites.
+ 
+I gravitate toward roles where data is treated as a core product and a first-class part of decision-making infrastructure.
 
-🛠️ I use tools such as SQL, Python, Spark, Databricks, Airflow, Snowflake, AWS, Azure, Power BI, and QuickSight to transform data into concrete actions, focusing on efficiency gains, resource savings, and scalability. I have delivered high-impact projects, such as the modernization of negative credit and bank risk systems, generating multimillion-dollar savings and significant operational improvements.
-
-📚 I am a Control and Automation Engineer with postgraduate degrees in Economics and Software Engineering, which allows me to combine a robust technical foundation with analytical and strategic vision. I have also worked on projects in the aerospace and automotive sectors, bringing multidisciplinary expertise to solve complex problems with creativity and consistency.
-
-- 📍  I'm currently living in **São Paulo, Brazil**.
-- ⚙️ I use daily: `Snowflake`, `SQL` and `Python`.
-- 🌱 I'm currently studying **Data Analytics**.
+- ⚙️ I use daily: `Snowflake`, `AWS`, `dbt`, `SQL` and `Python`.
+- 🌱 I'm currently studying **Analytics Engineer**.
 - 📝 English: EFSET English Certificate 68/100 (C1 Advanced)
 (https://www.efset.org/cert/zLkYKU)
 - 📫 How to reach me:
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/vin%C3%ADcius-azevedo-45180ab2/)](https://www.linkedin.com/in/vin%C3%ADcius-a-45180ab2/)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:vmeazevedo@gmail.com)](mailto:vmeazevedo@gmail.com)
-<br/><br><br>
+
 
 ## :trophy: My favorite projects:
 - myCrypto_MercadoBitcoin: 

@@ -45,12 +45,3 @@ CRUD application with the possibility of integration with a cloud database (RDS-
 Interview given to Sergio Sacanni's Science Without End channel (Space Today) about software development in the aerospace segment.
 
 [Ciência Sem Fim - Vinícius Azevedo](https://www.youtube.com/watch?v=IScvQU9N1zk&ab_channel=Ci%C3%AAnciaSemFim)
-
-<br><br><br>
-
-# 📊 GitHub Stats:
-![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=vmeazevedo&show_icons=true&theme=dark&background=000000)
-
-[![Top Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=vmeazevedo&layout=compact&theme=dark&background=000000)](https://github.com/anuraghazra/github-readme-stats)
-
-<a href="https://stardev.io/developers/vmeazevedo"><img alt="Check out vmeazevedo's profile on stardev.io" src="https://stardev.io/developers/vmeazevedo/badge/languages/country.svg" /></a>

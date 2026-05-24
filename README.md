@@ -1,6 +1,6 @@
 # About Me:
 
-I'm Vinícius Azevedo.<br><br>
+I'm Vinícius Azevedo.<br>
 
 Engineer specialized in building mission-critical systems, with a career spanning embedded automotive platforms, banking infrastructure, and modern data platforms.
  

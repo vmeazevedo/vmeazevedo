@@ -1,47 +1,28 @@
-# About Me:
+<div align="center">
 
-I'm Vinícius Azevedo.<br>
+# `// VINÍCIUS AZEVEDO`
+### `SENIOR DATA PLATFORM ENGINEER` · `MISSION-CRITICAL SYSTEMS`
 
-Engineer specialized in building mission-critical systems, with a career spanning embedded automotive platforms, banking infrastructure, and modern data platforms.
- 
-Currently a Senior Data Platform Engineer, I design and scale the data systems behind strategic decisions and critical operations — pipelines, platforms, and automation built for reliability at production scale. My work sits at the intersection of data engineering, analytics, and business strategy, with a strong bias toward systems that are correct, observable, and accountable.
- 
-My background in regulated and high-stakes industries — automotive, financial services, renewable energy — shaped how I think about software: data correctness and system reliability aren't features, they're prerequisites.
- 
-I gravitate toward roles where data is treated as a core product and a first-class part of decision-making infrastructure.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7a00ff,100:00f0ff&height=120&section=header" width="100%" />
 
-- ⚙️ I use daily: `Snowflake`, `AWS`, `dbt`, `SQL` and `Python`.
-- 🌱 I'm currently studying **Analytics Engineer**.
-- 📝 English: EFSET English Certificate 68/100 (C1 Advanced)
-(https://www.efset.org/cert/zLkYKU)
-- 📫 How to reach me:
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/vin%C3%ADcius-azevedo-45180ab2/)](https://www.linkedin.com/in/vin%C3%ADcius-a-45180ab2/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-ACTIVE-00f0ff?style=for-the-badge&logo=linkedin&logoColor=0d0221&labelColor=0d0221)](https://www.linkedin.com/in/vin%C3%ADcius-azevedo-45180ab2/)
+[![EFSET C1](https://img.shields.io/badge/EFSET-C1%2068%2F100-ff0055?style=for-the-badge&labelColor=0d0221)](https://www.efset.org/cert/zLkYKU)
+[![Status](https://img.shields.io/badge/MODE-ANALYTICS%20ENGINEER%20LAB-7a00ff?style=for-the-badge&labelColor=0d0221)](#)
 
+</div>
 
-## :trophy: My favorite projects:
-- myCrypto_MercadoBitcoin: 
-Crypto value monitoring application through Bitcoin Market API via terminal or using the integrated Bot Telegram **@my_mb_bot**.
+---
 
-[myCrypto_MercadoBitcoin](https://github.com/vmeazevedo/myCrypto_MercadoBitcoin)
+## `> SYSTEM.PROFILE`
 
-- myFII_B3: 
-Tickers B3 values monitoring application via terminal.
+> **Correctness and reliability are prerequisites, not features.**
 
-[myFII_B3:](https://github.com/vmeazevedo/myFII_B3)
+Engineer specialized in **mission-critical systems**, spanning embedded automotive platforms, banking infrastructure, and modern data platforms. As a **Senior Data Platform Engineer**, I design and scale pipelines, platforms, and automation behind strategic decisions—built for observability, accountability, and production scale.
 
-- REST-API-Flask_VINEFLIX: 
-REST API application for managing registration information in Python using Flask Framework and MVC standard with control of user registration, login and logout.
+Background across **automotive**, **financial services**, and **renewable energy** shapes how I treat data: a core product and first-class decision-making infrastructure.
 
-[REST-API-Flask_VINEFLIX](https://github.com/vmeazevedo/REST-API-Flask_VINEFLIX)
-
-
-- pyForms_OpenCV-MySQL:
-CRUD application with the possibility of integration with a cloud database (RDS-AWS) integrated with a facial recognition system directly from the database, returning the data found in the frame.
-
-[pyForms_OpenCV-MySQL](https://github.com/vmeazevedo/pyForms_OpenCV-MySQL)
-
-
-- Entrevista - Ciência Sem Fim: 
-Interview given to Sergio Sacanni's Science Without End channel (Space Today) about software development in the aerospace segment.
-
-[Ciência Sem Fim - Vinícius Azevedo](https://www.youtube.com/watch?v=IScvQU9N1zk&ab_channel=Ci%C3%AAnciaSemFim)
+```yaml
+runtime:
+  stack_daily: [Snowflake, AWS, dbt, SQL, Python]
+  active_module: Analytics Engineer
+  clearance: EFSET 68/100 (C1 Advanced)

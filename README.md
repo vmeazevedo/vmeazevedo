@@ -53,6 +53,7 @@ runtime:
 
 mission:
   objective: "Build systems that matter."
+```
 
 ---
 

@@ -24,6 +24,56 @@ My experience across high-stakes and regulated industries has shaped my engineer
 
 I’m also expanding into AI Engineering, exploring practical applications of LLMs and intelligent agents to build the next generation of software and data systems.
 
+---
+
 ```yaml
+system:
+  identity: "Vinícius Azevedo"
+  designation: "Senior Analytics Engineer"
+  specialization: "Mission-Critical Systems"
+  status: "OPERATIONAL"
+
+domains:
+  - Aerospace
+  - Automotive
+  - Financial Services
+  - Renewable Energy
+
+engineering:
+  - Software Engineering
+  - Data Engineering
+  - Platform Architecture
+  - AI Engineering
+
 runtime:
-  stack_daily: [AI, Snowflake, AWS, dbt, SQL, Python, Rust]
+  stack_daily: [Python, SQL, Snowflake, AWS, dbt, Rust]
+  intelligence: [LLMs, AI Agents]
+  orchestration: [Prefect, GitHub Actions]
+  principles: [Reliability, Observability, Integrity, Accountability]
+
+mission:
+  objective: "Build systems that matter."
+
+---
+
+## `> ENGINEERING.PHILOSOPHY
+
+01  RELIABILITY     Systems must work when it matters.
+02  INTEGRITY       Data must be trusted before it is used.
+03  OBSERVABILITY   If it cannot be understood, it cannot be operated.
+04  AUTOMATION      Repetitive work is an engineering opportunity.
+05  INTELLIGENCE    Build systems that do more than process information.
+
+---
+
+<div align="center">
+
+// END OF TRANSMISSION
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:7a00ff,100:0d0221&height=100&section=footer" width="100%" />
+
+[ SYSTEM STATUS: OPERATIONAL ]
+[ ENGINEERING MODE: ACTIVE ]
+[ BUILDING SYSTEMS THAT MATTER ]
+
+</div>

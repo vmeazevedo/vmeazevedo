@@ -57,24 +57,10 @@ mission:
 
 ---
 
-## `> ENGINEERING.PHILOSOPHY
-
-01  RELIABILITY     Systems must work when it matters.
-02  INTEGRITY       Data must be trusted before it is used.
-03  OBSERVABILITY   If it cannot be understood, it cannot be operated.
-04  AUTOMATION      Repetitive work is an engineering opportunity.
-05  INTELLIGENCE    Build systems that do more than process information.
-
----
-
 <div align="center">
 
 // END OF TRANSMISSION
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:7a00ff,100:0d0221&height=100&section=footer" width="100%" />
-
-[ SYSTEM STATUS: OPERATIONAL ]
-[ ENGINEERING MODE: ACTIVE ]
-[ BUILDING SYSTEMS THAT MATTER ]
 
 </div>

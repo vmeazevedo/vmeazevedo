@@ -2,6 +2,8 @@
 
 <h3 align="center">
   SENIOR ANALYTICS ENGINEER
+</h3>
+<h3 align="center">
   MISSION-CRITICAL SYSTEMS
 </h3>
 

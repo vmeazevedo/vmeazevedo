@@ -3,9 +3,6 @@
 <h3 align="center">
   SENIOR ANALYTICS ENGINEER
 </h3>
-<h3 align="center">
-  MISSION-CRITICAL SYSTEMS
-</h3>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:7a00ff,100:00f0ff&height=120&section=header" width="100%" />
 
